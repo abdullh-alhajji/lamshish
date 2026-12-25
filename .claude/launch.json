@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "lamshish", "runtimeExecutable": "node", "runtimeArgs": ["C:/Users/1/AppData/Local/Temp/claude/s/708289112927/scratchpad/serve.mjs"], "port": 5173 }
+  ]
+}
